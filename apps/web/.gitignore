@@ -1,0 +1,10 @@
+# dependencies
+node_modules
+# build
+.next
+out
+# env (API URL)
+.env.local
+.env*.local
+# debug
+npm-debug.log*

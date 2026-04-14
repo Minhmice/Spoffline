@@ -1,0 +1,14 @@
+{
+  "name": "spoffline-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w spotdl-web-app",
+    "build": "npm run build -w spotdl-web-app",
+    "start": "npm run start -w spotdl-web-app",
+    "lint": "npm run lint -w spotdl-web-app"
+  }
+}
